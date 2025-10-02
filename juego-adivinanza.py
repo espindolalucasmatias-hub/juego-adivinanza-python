@@ -26,6 +26,6 @@ while not numero_adivinado and cant_intentos < cant_maxintentos:
     cant_intentos +=1
 
 if not cant_intentos < cant_maxintentos:
-    print("!Lo siento has supero el limite de intentos!")
+    print("!Lo siento has superado el limite de intentos!")
 
 
